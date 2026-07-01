@@ -1,0 +1,680 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nagella Balaji | Aspiring SDET & AI/ML Engineer</title>
+  <meta name="description" content="Professional portfolio of Nagella Balaji, an Aspiring Software Development Engineer in Test (SDET) and AI/ML enthusiast. Proficient in Python, Java, Selenium, API testing, and computer vision models.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navigation Header -->
+  <header id="header">
+    <div class="container">
+      <nav>
+        <a href="#home" class="logo">Balaji<span>.</span></a>
+        
+        <ul class="nav-links" id="nav-links">
+          <li><a href="#home" class="active">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#sandbox">Console</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <div class="nav-actions">
+          <!-- Theme Toggle Switcher -->
+          <button class="theme-toggle-btn" id="theme-toggle" aria-label="Toggle theme">
+            <!-- Sun Icon for Light Mode -->
+            <svg class="sun-icon" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="5"></circle>
+              <line x1="12" y1="1" x2="12" y2="3"></line>
+              <line x1="12" y1="21" x2="12" y2="23"></line>
+              <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+              <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+              <line x1="1" y1="12" x2="3" y2="12"></line>
+              <line x1="21" y1="12" x2="23" y2="12"></line>
+              <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+              <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+            </svg>
+            <!-- Moon Icon for Dark Mode -->
+            <svg class="moon-icon" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+            </svg>
+          </button>
+
+          <a href="#contact" class="btn btn-primary btn-sm">Hire Me</a>
+
+          <button class="menu-toggle" id="menu-toggle" aria-label="Open navigation menu">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="3" y1="12" x2="21" y2="12"></line>
+              <line x1="3" y1="6" x2="21" y2="6"></line>
+              <line x1="3" y1="18" x2="21" y2="18"></line>
+            </svg>
+          </button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="container">
+      <div class="hero-grid">
+        <div class="hero-info-wrapper">
+          <div class="social-links">
+            <a href="https://github.com/nagellabalaji" target="_blank" class="social-icon" aria-label="GitHub">
+              <svg viewBox="0 0 24 24"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+            </a>
+            <a href="mailto:nagellabalaji143@gmail.com" class="social-icon" aria-label="Email">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+            </a>
+            <a href="tel:+916301132889" class="social-icon" aria-label="Phone">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+            </a>
+          </div>
+          <p class="hero-subtitle">Aspiring SDET & AI/ML Engineer</p>
+          <h1 class="hero-title">Hi, I'm Nagella Balaji</h1>
+          <p class="hero-desc">
+            Passionate Software Development Engineer in Test (SDET) and AI/ML engineer. Proficient in automation testing, defect tracking, and computer vision models. Delivering high-quality, reliable, and intelligent software.
+          </p>
+          <div class="hero-ctas">
+            <a href="#contact" class="btn btn-primary">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+              Contact Me
+            </a>
+            <a href="https://github.com/nagellabalaji" target="_blank" class="btn btn-outline">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+              View GitHub
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-image-container">
+          <div class="hero-image-wrapper">
+            <img src="assets/user_photo.jpg" alt="Nagella Balaji Portrait" class="hero-img">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Me Section -->
+  <section id="about" class="section" style="background-color: var(--bg-secondary);">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-image-container">
+          <div class="about-image-wrapper">
+            <img src="assets/user_photo.jpg" alt="Nagella Balaji Portrait" class="about-img">
+          </div>
+        </div>
+
+        <div class="about-info-wrapper">
+          <h2 class="about-title">About Me</h2>
+          <p class="about-desc">
+            I am a B.Tech Information Technology student specializing in Software Development engineering in Test (SDET) and Artificial Intelligence. By combining automation methodologies (Selenium, TestNG, JUnit) with machine learning pipelines, I build robust, bug-free applications and train high-performing computer vision models. I thrive in Agile team environments where I can leverage automated testing frameworks to secure product quality and accelerate CI/CD workflows.
+          </p>
+          <div class="about-stats">
+            <div class="stat-card">
+              <div class="stat-number">76%</div>
+              <div class="stat-label">B.Tech IT GPA</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-number">92%</div>
+              <div class="stat-label">Plate Detection Acc.</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-number">+25%</div>
+              <div class="stat-label">ML Detection Boost</div>
+            </div>
+          </div>
+          <a href="#experience" class="btn btn-outline">My Journey</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="section">
+    <div class="container">
+      <h2>My Skills</h2>
+      <p class="section-subtitle">Proficiencies in programming languages, automated testing frameworks, dev tools, and machine learning models.</p>
+      
+      <div class="skills-grid">
+        <!-- Python Skill -->
+        <div class="skill-card">
+          <div class="skill-header">
+            <div class="skill-icon-wrapper">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M11.95 2C6.73 2 7.02 4.27 7.02 4.27l.03 2.18h4.99v.7h-7s-3.05.35-3.05 4.3c0 3.96 2.65 4.14 2.65 4.14h1.58v-2.22s-.08-2.65 2.61-2.65h4.94s2.58-.06 2.58-2.5v-4.1C21.35 4.12 17.18 2 11.95 2z" fill="#3776AB"/><path d="M12.05 22c5.22 0 4.93-2.27 4.93-2.27l-.03-2.18h-4.99v-.7h7s3.05-.35 3.05-4.3c0-3.96-2.65-4.14-2.65-4.14h-1.58v2.22s.08 2.65-2.61 2.65H10.3s-2.58.06-2.58 2.5v4.1c0 0 4.17 2.12 9.4 2.12z" fill="#FFE054"/></svg>
+            </div>
+            <span class="skill-name">Python</span>
+          </div>
+          <div class="skill-progress-container">
+            <div class="skill-progress-info">
+              <span class="skill-progress-label">Proficiency</span>
+              <span class="skill-progress-percent">95%</span>
+            </div>
+            <div class="skill-progress-track">
+              <div class="skill-progress-bar animate-progress" data-width="95%"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Java Skill -->
+        <div class="skill-card">
+          <div class="skill-header">
+            <div class="skill-icon-wrapper">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8h1a4 4 0 0 1 0 8h-1"></path><path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"></path><line x1="6" y1="2" x2="6" y2="4"></line><line x1="10" y1="2" x2="10" y2="4"></line><line x1="14" y1="2" x2="14" y2="4"></line></svg>
+            </div>
+            <span class="skill-name">Java</span>
+          </div>
+          <div class="skill-progress-container">
+            <div class="skill-progress-info">
+              <span class="skill-progress-label">Proficiency</span>
+              <span class="skill-progress-percent">85%</span>
+            </div>
+            <div class="skill-progress-track">
+              <div class="skill-progress-bar animate-progress" data-width="85%"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Selenium WebDriver Skill -->
+        <div class="skill-card">
+          <div class="skill-header">
+            <div class="skill-icon-wrapper">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zM9.5 15.5c0 .83-.67 1.5-1.5 1.5H5.5c-.83 0-1.5-.67-1.5-1.5v-7c0-.83.67-1.5 1.5-1.5H8c.83 0 1.5.67 1.5 1.5V11c0 .83-.67 1.5-1.5 1.5v.5h1.5v2.5zm10.5 0c0 .83-.67 1.5-1.5 1.5h-3c-.83 0-1.5-.67-1.5-1.5v-7c0-.83.67-1.5 1.5-1.5h3c.83 0 1.5.67 1.5 1.5v2.5h-1.5V11c0-.28-.22-.5-.5-.5h-1v1.5h2v1.5h-2V15h1c.28 0 .5-.22.5-.5v-.5h1.5v1.5z" fill="#43B02A"/></svg>
+            </div>
+            <span class="skill-name">Selenium WebDriver</span>
+          </div>
+          <div class="skill-progress-container">
+            <div class="skill-progress-info">
+              <span class="skill-progress-label">Proficiency</span>
+              <span class="skill-progress-percent">90%</span>
+            </div>
+            <div class="skill-progress-track">
+              <div class="skill-progress-bar animate-progress" data-width="90%"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- React JS Skill -->
+        <div class="skill-card">
+          <div class="skill-header">
+            <div class="skill-icon-wrapper">
+              <svg viewBox="-11.5 -10.23 23 20.47"><circle r="2.05" fill="#61dafb"/><g stroke="#61dafb" stroke-width="1" fill="none"><ellipse rx="11" ry="4.2"/><ellipse rx="11" ry="4.2" transform="rotate(60)"/><ellipse rx="11" ry="4.2" transform="rotate(120)"/></g></svg>
+            </div>
+            <span class="skill-name">React JS</span>
+          </div>
+          <div class="skill-progress-container">
+            <div class="skill-progress-info">
+              <span class="skill-progress-label">Proficiency</span>
+              <span class="skill-progress-percent">75%</span>
+            </div>
+            <div class="skill-progress-track">
+              <div class="skill-progress-bar animate-progress" data-width="75%"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- SQL / MySQL Skill -->
+        <div class="skill-card">
+          <div class="skill-header">
+            <div class="skill-icon-wrapper">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"></ellipse><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path><path d="M3 12c0 1.66 4 3 9 3s9-1.34 9-3"></path></svg>
+            </div>
+            <span class="skill-name">SQL & Databases</span>
+          </div>
+          <div class="skill-progress-container">
+            <div class="skill-progress-info">
+              <span class="skill-progress-label">Proficiency</span>
+              <span class="skill-progress-percent">85%</span>
+            </div>
+            <div class="skill-progress-track">
+              <div class="skill-progress-bar animate-progress" data-width="85%"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Machine Learning & YOLOv7 Skill -->
+        <div class="skill-card">
+          <div class="skill-header">
+            <div class="skill-icon-wrapper">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9.5 2A2.5 2.5 0 0 1 12 4.5v15a2.5 2.5 0 0 1-4.96-.44 2.5 2.5 0 0 1 0-3.12 3 3 0 0 1 0-3.88 2.5 2.5 0 0 1 0-3.12A2.5 2.5 0 0 1 9.5 2z"></path><path d="M14.5 2A2.5 2.5 0 0 0 12 4.5v15a2.5 2.5 0 0 0 4.96-.44 2.5 2.5 0 0 0 0-3.12 3 3 0 0 0 0-3.88 2.5 2.5 0 0 0 0-3.12A2.5 2.5 0 0 0 14.5 2z"></path><path d="M12 12h10"></path><path d="M12 7h5"></path><path d="M12 17h5"></path><circle cx="20" cy="5" r="1"></circle><circle cx="17" cy="7" r="1"></circle><circle cx="22" cy="12" r="1"></circle><circle cx="17" cy="17" r="1"></circle><circle cx="20" cy="19" r="1"></circle></svg>
+            </div>
+            <span class="skill-name">AI / Computer Vision</span>
+          </div>
+          <div class="skill-progress-container">
+            <div class="skill-progress-info">
+              <span class="skill-progress-label">Proficiency</span>
+              <span class="skill-progress-percent">88%</span>
+            </div>
+            <div class="skill-progress-track">
+              <div class="skill-progress-bar animate-progress" data-width="88%"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Postman & API Testing Skill -->
+        <div class="skill-card">
+          <div class="skill-header">
+            <div class="skill-icon-wrapper">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="8" rx="2" ry="2"></rect><rect x="2" y="14" width="20" height="8" rx="2" ry="2"></rect><line x1="6" y1="6" x2="6.01" y2="6"></line><line x1="6" y1="18" x2="6.01" y2="18"></line><line x1="20" y1="10" x2="20" y2="14"></line></svg>
+            </div>
+            <span class="skill-name">REST API & Postman</span>
+          </div>
+          <div class="skill-progress-container">
+            <div class="skill-progress-info">
+              <span class="skill-progress-label">Proficiency</span>
+              <span class="skill-progress-percent">82%</span>
+            </div>
+            <div class="skill-progress-track">
+              <div class="skill-progress-bar animate-progress" data-width="82%"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Jenkins & CI/CD Pipelines Skill -->
+        <div class="skill-card">
+          <div class="skill-header">
+            <div class="skill-icon-wrapper">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+            </div>
+            <span class="skill-name">Jenkins & CI/CD</span>
+          </div>
+          <div class="skill-progress-container">
+            <div class="skill-progress-info">
+              <span class="skill-progress-label">Proficiency</span>
+              <span class="skill-progress-percent">80%</span>
+            </div>
+            <div class="skill-progress-track">
+              <div class="skill-progress-bar animate-progress" data-width="80%"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience & Education Section -->
+  <section id="experience" class="section" style="background-color: var(--bg-secondary);">
+    <div class="container">
+      <h2>Experience & Education</h2>
+      <p class="section-subtitle">A timeline of my professional training, academic credentials, and internship contributions.</p>
+
+      <div class="timeline">
+        <!-- Experience 1 -->
+        <div class="timeline-item left-item">
+          <div class="timeline-content">
+            <div class="timeline-date">July 2025 – September 2025</div>
+            <h3 class="timeline-title">AI & Machine Learning Intern</h3>
+            <div class="timeline-subtitle">Inovate Intern (Remote)</div>
+            <div class="timeline-desc">
+              <ul>
+                <li>Developed and tested ML classification models, achieving over 90% accuracy.</li>
+                <li>Applied OpenCV and YOLOv7 framework, boosting object detection speed/accuracy by 25%.</li>
+                <li>Conducted defect tracking, documented tests, and collaborated in Agile scrum processes.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Education 1 -->
+        <div class="timeline-item right-item">
+          <div class="timeline-content">
+            <div class="timeline-date">2022 – 2026</div>
+            <h3 class="timeline-title">Bachelor of Technology – IT</h3>
+            <div class="timeline-subtitle">N.B.K.R Institute of Science and Technology, Vidyanagar, AP</div>
+            <div class="timeline-desc">
+              <ul>
+                <li>Specialization: Information Technology.</li>
+                <li>Academic Performance: 76% Cumulative Score.</li>
+                <li>Focused on Data Structures, Algorithms, DBMS, and Software Project Quality Management.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Education 2 -->
+        <div class="timeline-item left-item">
+          <div class="timeline-content">
+            <div class="timeline-date">2020 – 2022</div>
+            <h3 class="timeline-title">Intermediate (Class XII) – MPC</h3>
+            <div class="timeline-subtitle">Narayana Junior College, Gudur, AP</div>
+            <div class="timeline-desc">
+              <ul>
+                <li>Mathematics, Physics, Chemistry stream.</li>
+                <li>Academic Performance: 56% Cumulative Score.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Education 3 -->
+        <div class="timeline-item right-item">
+          <div class="timeline-content">
+            <div class="timeline-date">2019 – 2020</div>
+            <h3 class="timeline-title">SSC (Class X)</h3>
+            <div class="timeline-subtitle">ZPP High School, Andhra Pradesh</div>
+            <div class="timeline-desc">
+              <ul>
+                <li>Secondary School Certificate.</li>
+                <li>Academic Performance: 86% Cumulative Score.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Certifications Sub-Grid -->
+      <h3 style="text-align: center; font-size: 1.75rem; margin-top: 5rem;">Certifications</h3>
+      <div class="certs-grid">
+        <!-- Cert 1 -->
+        <div class="cert-card">
+          <div class="cert-icon-wrapper">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+          </div>
+          <div class="cert-info">
+            <span class="cert-name">Python (Intermediate)</span>
+            <span class="cert-issuer">HackerRank</span>
+          </div>
+        </div>
+        <!-- Cert 2 -->
+        <div class="cert-card">
+          <div class="cert-icon-wrapper">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+          </div>
+          <div class="cert-info">
+            <span class="cert-name">SQL (Intermediate)</span>
+            <span class="cert-issuer">HackerRank</span>
+          </div>
+        </div>
+        <!-- Cert 3 -->
+        <div class="cert-card">
+          <div class="cert-icon-wrapper">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+          </div>
+          <div class="cert-info">
+            <span class="cert-name">AI Fundamentals</span>
+            <span class="cert-issuer">IBM Skills Build</span>
+          </div>
+        </div>
+        <!-- Cert 4 -->
+        <div class="cert-card">
+          <div class="cert-icon-wrapper">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+          </div>
+          <div class="cert-info">
+            <span class="cert-name">Privacy & Social Media Security</span>
+            <span class="cert-issuer">NPTEL</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Interactive Sandbox Section -->
+  <section id="sandbox" class="section">
+    <div class="container">
+      <h2>Interactive QA & AI Console</h2>
+      <p class="section-subtitle">Interact with my live automation scripts and AI model outputs directly in this simulated workspace.</p>
+      
+      <div class="sandbox-container">
+        <!-- Terminal Sidebar -->
+        <div class="sandbox-sidebar">
+          <div class="sidebar-title">Workspace files</div>
+          <div class="sidebar-files">
+            <button class="file-btn active" id="btn-sdet-tab" data-file="sdet">
+              <svg viewBox="0 0 24 24" class="file-icon"><path d="M12 2H6c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V8l-6-6zm4 16H8v-2h8v2zm0-4H8v-2h8v2zm-3-5V3.5L18.5 9H13z"/></svg>
+              run-sdet-tests.sh
+            </button>
+            <button class="file-btn" id="btn-yolo-tab" data-file="yolo">
+              <svg viewBox="0 0 24 24" class="file-icon"><path d="M12 2H6c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V8l-6-6zm4 16H8v-2h8v2zm0-4H8v-2h8v2zm-3-5V3.5L18.5 9H13z"/></svg>
+              inspect-yolov7.py
+            </button>
+          </div>
+        </div>
+        
+        <!-- Terminal Window -->
+        <div class="terminal-window">
+          <div class="terminal-header">
+            <div class="terminal-dots">
+              <span class="dot red"></span>
+              <span class="dot yellow"></span>
+              <span class="dot green"></span>
+            </div>
+            <div class="terminal-title-text">bash - balaji@sdet-portfolio</div>
+          </div>
+          
+          <div class="terminal-body">
+            <!-- SDET Shell Tab -->
+            <div class="terminal-tab-content active" id="tab-sdet">
+              <div class="terminal-output" id="sdet-log">
+                <span class="command-line"><span class="prompt">balaji@sdet-portfolio:~$</span> bash run-sdet-tests.sh</span>
+                <div class="log-lines" id="sdet-log-lines">
+                  <div class="log-entry info">Click "Run Test Suite" below to trigger Selenium & TestNG execution...</div>
+                </div>
+              </div>
+              <button class="btn btn-primary btn-sm run-btn" id="run-sdet-btn">Run Test Suite</button>
+            </div>
+            
+            <!-- YOLO Python Tab -->
+            <div class="terminal-tab-content" id="tab-yolo">
+              <div class="yolo-sandbox" id="yolo-container">
+                <div class="yolo-visual">
+                  <img src="assets/project6.png" alt="Scanning Vehicle" class="yolo-scan-img">
+                  <div class="scan-bar"></div>
+                  <div class="bounding-box">AP 26 AX 9999</div>
+                </div>
+                <div class="yolo-output">
+                  <span class="command-line"><span class="prompt">balaji@sdet-portfolio:~$</span> python inspect-yolov7.py</span>
+                  <pre class="json-output"><code id="yolo-json">Click "Analyze Video Stream" below to run YOLOv7 inference...</code></pre>
+                </div>
+              </div>
+              <button class="btn btn-primary btn-sm run-btn" id="run-yolo-btn">Analyze Video Stream</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="section">
+    <div class="container">
+      <h2>My Projects</h2>
+      <p class="section-subtitle">Featured projects highlighting model development in AI/ML and validation framework testing in SDET roles.</p>
+
+      <div class="projects-grid">
+        <!-- Project 1 -->
+        <div class="project-card">
+          <div class="project-image-wrapper">
+            <img src="assets/project6.png" alt="Number Plate Detection Application UI" class="project-img">
+          </div>
+          <div class="project-content">
+            <div class="project-tags">
+              <span class="project-tag">Python</span>
+              <span class="project-tag">YOLOv7</span>
+              <span class="project-tag">OpenCV</span>
+            </div>
+            <h3 class="project-title">Real-Time Number Plate Detection</h3>
+            <p class="project-desc">AI automated system to detect vehicle plates from streams with 92% accuracy. Designed regression test cases on 500+ images.</p>
+            <div class="project-actions">
+              <a href="https://github.com/nagellabalaji" target="_blank" class="btn btn-outline btn-sm">Code</a>
+              <a href="#" class="btn btn-primary btn-sm">Demo</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="project-card">
+          <div class="project-image-wrapper">
+            <img src="assets/project2.png" alt="Traffic Monitoring Dashboard" class="project-img">
+          </div>
+          <div class="project-content">
+            <div class="project-tags">
+              <span class="project-tag">Python</span>
+              <span class="project-tag">VANET</span>
+              <span class="project-tag">QA testing</span>
+            </div>
+            <h3 class="project-title">VIGIL VANET smart traffic</h3>
+            <p class="project-desc">Ad-hoc network monitoring system to detect traffic violations, cutting inspection costs by 40%. Managed test tracking in Agile.</p>
+            <div class="project-actions">
+              <a href="https://github.com/nagellabalaji" target="_blank" class="btn btn-outline btn-sm">Code</a>
+              <a href="#" class="btn btn-primary btn-sm">Demo</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 3 -->
+        <div class="project-card">
+          <div class="project-image-wrapper">
+            <img src="assets/project1.png" alt="Automated Test Framework UI" class="project-img">
+          </div>
+          <div class="project-content">
+            <div class="project-tags">
+              <span class="project-tag">Java</span>
+              <span class="project-tag">Selenium</span>
+              <span class="project-tag">TestNG</span>
+            </div>
+            <h3 class="project-title">UI Automation Test Suite</h3>
+            <p class="project-desc">Designed an end-to-end regression automated test pack using Selenium WebDriver, validating responsive states and functional UI elements.</p>
+            <div class="project-actions">
+              <a href="https://github.com/nagellabalaji" target="_blank" class="btn btn-outline btn-sm">Code</a>
+              <a href="#" class="btn btn-primary btn-sm">Demo</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 4 -->
+        <div class="project-card">
+          <div class="project-image-wrapper">
+            <img src="assets/project4.png" alt="API testing logs dashboard" class="project-img">
+          </div>
+          <div class="project-content">
+            <div class="project-tags">
+              <span class="project-tag">JUnit</span>
+              <span class="project-tag">Postman</span>
+              <span class="project-tag">REST APIs</span>
+            </div>
+            <h3 class="project-title">REST API Validation Pack</h3>
+            <p class="project-desc">Engineered API automation test assertions in Postman and JUnit, checking payload constraints, state codes, and query latencies.</p>
+            <div class="project-actions">
+              <a href="https://github.com/nagellabalaji" target="_blank" class="btn btn-outline btn-sm">Code</a>
+              <a href="#" class="btn btn-primary btn-sm">Demo</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 5 -->
+        <div class="project-card">
+          <div class="project-image-wrapper">
+            <img src="assets/project3.png" alt="AI Classification models dashboard" class="project-img">
+          </div>
+          <div class="project-content">
+            <div class="project-tags">
+              <span class="project-tag">Python</span>
+              <span class="project-tag">Scikit-Learn</span>
+              <span class="project-tag">ML Models</span>
+            </div>
+            <h3 class="project-title">AI Classification Sandbox</h3>
+            <p class="project-desc">Developed structured data classifiers using custom Python scripts, reaching 90%+ classification scores through statistical tuning.</p>
+            <div class="project-actions">
+              <a href="https://github.com/nagellabalaji" target="_blank" class="btn btn-outline btn-sm">Code</a>
+              <a href="#" class="btn btn-primary btn-sm">Demo</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 6 -->
+        <div class="project-card">
+          <div class="project-image-wrapper">
+            <img src="assets/project5.png" alt="CI/CD regression workflow pipeline" class="project-img">
+          </div>
+          <div class="project-content">
+            <div class="project-tags">
+              <span class="project-tag">Jenkins</span>
+              <span class="project-tag">Docker</span>
+              <span class="project-tag">JIRA</span>
+            </div>
+            <h3 class="project-title">Agile CI/CD Test Pipeline</h3>
+            <p class="project-desc">Integrated automated execution triggers within Jenkins pipelines, feeding passing states to dashboard reports and reporting bugs directly to JIRA.</p>
+            <div class="project-actions">
+              <a href="https://github.com/nagellabalaji" target="_blank" class="btn btn-outline btn-sm">Code</a>
+              <a href="#" class="btn btn-primary btn-sm">Demo</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="view-all-wrapper">
+        <a href="https://github.com/nagellabalaji" target="_blank" class="btn btn-primary">View All Projects on GitHub</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="section" style="background-color: var(--bg-secondary);">
+    <div class="container">
+      <div class="contact-form-wrapper" style="max-width: 600px; margin: 0 auto;">
+        <form class="contact-form" id="contact-form">
+          <h2 style="text-align: left; margin-bottom: 0.5rem;">Get In Touch</h2>
+          <p style="color: var(--text-secondary); margin-bottom: 2rem;">Feel free to drop a message regarding job opportunities or collaboration projects.</p>
+          
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="first-name">First Name</label>
+              <input type="text" id="first-name" class="form-control" placeholder="Nagella" required>
+            </div>
+            <div class="form-group">
+              <label for="last-name">Last Name</label>
+              <input type="text" id="last-name" class="form-control" placeholder="Balaji" required>
+            </div>
+            <div class="form-group full-width">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" class="form-control" placeholder="nagellabalaji143@gmail.com" required>
+            </div>
+            <div class="form-group full-width">
+              <label for="phone">Phone Number</label>
+              <input type="tel" id="phone" class="form-control" placeholder="+91 6301132889">
+            </div>
+            <div class="form-group full-width">
+              <label for="message">Your Message</label>
+              <textarea id="message" class="form-control" placeholder="Write your message here..." required></textarea>
+            </div>
+          </div>
+          <button type="submit" class="btn btn-primary">Send Message</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-top">
+        <a href="#home" class="logo">Balaji<span>.</span></a>
+        <ul class="footer-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#sandbox">Console</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Nagella Balaji. All rights reserved.</p>
+        <p>Tirupathi District, Andhra Pradesh, India</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
